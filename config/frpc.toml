@@ -1,0 +1,9 @@
+serverAddr = ""
+serverPort = 0
+
+[[proxies]]
+name = ""
+type = "tcp"
+localIP = "127.0.0.1"
+localPort = 22
+remotePort = 0

@@ -1,0 +1,14 @@
+[Unit]
+Description=frpc client service
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/frpc
+ExecStart=/opt/frpc/start.sh
+ExecStop=/opt/frpc/stop.sh
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
